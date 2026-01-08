@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+}
+
+/* HEADER */
+.header {
+    background-color: #bfe9ee;
+    padding: 15px;
+}
+
+.header-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    width: 80px;
+    margin-right: 20px;
+}
+
+.judul h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.judul p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* MENU */
+.menu {
+    background-color: #ffffff;
+    padding: 20px;
+    border-right: 2px solid #999;
+}
+
+.menu h3 {
+    text-align: center;
+    font-size: 14px;
+}
+
+.menu a {
+    display: block;
+    background-color: #c8102e;
+    color: white;
+    padding: 10px;
+    margin: 8px 0;
+    text-decoration: none;
+    text-align: center;
+    font-size: 13px;
+}
+
+.menu a:hover {
+    background-color: #90001a;
+}
+
+/* CONTENT */
+.content {
+    padding: 30px;
+}
+
+/* FORM */
+input, textarea {
+    width: 200px;
+}
+
+/* JUDUL JADWAL */
+.judul-jadwal {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* JADWAL */
+.jadwal {
+    margin: auto;
+    border-collapse: collapse;
+    width: 95%;
+    font-size: 13px;
+}
+
+.jadwal th, .jadwal td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: center;
+}
+
+/* WARNA SESUAI SOAL */
+.senin {
+    background-color: #f8caca;
+}
+
+.selasa {
+    background-color: #ccf2cc;
+}
+
+.rabu {
+    background-color: #d6d6ff;
+}
+
+.kamis {
+    background-color: #fff0b3;
+}
+
+.proyek {
+    background-color: #f4b6b6;
+    font-weight: bold;
+}
+
+.istirahat {
+    background-color: #e0e0e0;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #bfe9ee;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 13px;
+}
